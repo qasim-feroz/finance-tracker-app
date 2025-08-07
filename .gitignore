@@ -1,0 +1,82 @@
+# ===============================
+# General System Junk
+# ===============================
+.DS_Store
+Thumbs.db
+*.log
+
+# ===============================
+# Node / React (finance-tracker-ui/)
+# ===============================
+finance-tracker-ui/node_modules/
+finance-tracker-ui/.pnp/
+finance-tracker-ui/.pnp.js
+finance-tracker-ui/.env.local
+finance-tracker-ui/.env.development.local
+finance-tracker-ui/.env.test.local
+finance-tracker-ui/.env.production.local
+finance-tracker-ui/build/
+finance-tracker-ui/.next/
+finance-tracker-ui/.turbo/
+finance-tracker-ui/.eslintcache
+
+# npm & yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE settings (common across frontend/backend)
+.vscode/
+.idea/
+
+# ===============================
+# .NET (FinanceTracker.Api/, FinanceTracker.Infrastructure/)
+# ===============================
+**/bin/
+**/obj/
+**/out/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+**/*.dbmdl
+**/*.pdb
+**/*.cache
+**/*.log
+
+# Entity Framework Migrations Cache
+**/_migrations/
+
+# ASP.NET secrets (if in use)
+**/secrets.json
+
+# Resharper / Rider files
+**/.resharper*/
+**/_ReSharper*/
+**/.idea/
+**/*.DotSettings.user
+
+# Local test results
+TestResult.xml
+TestResults/
+
+# Rider local settings
+.idea/
+
+# Visual Studio Code local history
+.history/
+
+# ===============================
+# Git-specific
+# ===============================
+*.orig
+*.rej
+*.bak
+*.tmp
+
+# Ignore environment-specific settings
+.env
+.env.*
+
+FinanceTracker.Infrastructure/Migrations/
